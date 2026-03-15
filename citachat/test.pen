@@ -1,0 +1,23 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Frame",
+      "clip": true,
+      "width": 800,
+      "height": 600,
+      "fill": "#FFFFFF",
+      "layout": "none"
+    }
+  ],
+  "imports": {
+    "0": "pencil:shadcn.lib.pen",
+    "e": "pencil:lunaris.lib.pen",
+    "O": "pencil:halo.lib.pen",
+    "m": "pencil:nitro.lib.pen"
+  }
+}
